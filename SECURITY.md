@@ -4,7 +4,7 @@ Goodu shows your Claude Code work in your own browser. To do that, it reads your
 
 **Goodu is closed source.** It is free to use, but the code is not public, so you are trusting me the way you trust any app that isn't open source. This page tells you what you are trusting it with.
 
-It describes Goodu 1.3.1 and later. **If you have an older version, update now:** versions before 1.3.1 have a serious security problem, described below.
+It describes Goodu 1.3.3 and later. **If you have an older version, update now:** versions before 1.3.1 have a serious security problem, described below.
 
 ## The short version
 
@@ -17,7 +17,7 @@ It describes Goodu 1.3.1 and later. **If you have an older version, update now:*
 ## What it reads
 
 - Claude Code's files: sessions, prompt history, plans, memory, background sessions, earlier file versions and settings.
-- Your Claude account profile, as saved by Claude Code: name, email, organization and plan. Goodu shows it on your screen. It does not use or show your password or sign-in tokens.
+- Your Claude account profile, as saved by Claude Code: name, email, organization and plan. Goodu shows it on your screen, and you can hide the name, email and plan in Settings, Privacy. It does not use or show your password or sign-in tokens.
 - The Claude desktop app's session list.
 - Codex sessions, if you use Codex. You can turn this off.
 - Git records, such as branch, commits and changed files, for folders you worked in.
@@ -26,7 +26,14 @@ It describes Goodu 1.3.1 and later. **If you have an older version, update now:*
 
 ## What it writes
 
-Goodu keeps its own data in one folder, `.goodu`, in your home folder. This includes compressed copies of your sessions. **The files are not encrypted**, so anyone who can sign in as you can read them.
+Goodu keeps its own data in one folder, `.goodu`, in your home folder. **The files are not encrypted**, so anyone who can sign in to your computer as you can read them.
+
+This can include compressed copies of your sessions:
+
+- On a new installation, Goodu copies nothing until you say yes.
+- If an earlier version already made copies, Goodu keeps making them and asks once whether to continue.
+- You can stop at any time. Copies already made stay until you delete them.
+- You can set a time limit of 90 days, 1 year or 3 years. Goodu then deletes its copies of sessions you have not used for that long, and says how many before you confirm. There is no limit unless you set one.
 
 It changes files elsewhere only when you ask it to:
 
@@ -46,7 +53,7 @@ Sessions and terminals you start can also change files, just as they would outsi
 |---|---|---|
 | You read, search or export | Nothing | Nowhere |
 | You start, resume or answer a session | What you type and what Claude Code reads | Anthropic, or the provider you set up, through your own Claude Code |
-| You turn on AI summaries (off at first) | Your prompts and Claude's replies, plus the folder, branch and edited file names | Anthropic, or the provider you set up, through your own Claude Code |
+| You ask for an AI summary (off until you turn it on) | Your prompts and Claude's replies, including anything private in them, plus the folder, branch and edited file names | Anthropic, or the provider you set up, through your own Claude Code |
 | You start or attach a cloud session | The task and what it needs | Anthropic |
 | You press "Check connections" | A connection test | The MCP servers you set up |
 | You press "Check GitHub" | The repository and branch name | GitHub, through your own `gh` command |

@@ -30,7 +30,7 @@ It opens in your browser and runs on your computer. There is no account to creat
 - **Search:** every prompt, reply, note and plan, across all projects.
 - **Projects:** each project's sessions, prompts, changed files, notes and decisions.
 - **Continue:** resume a session, or start a new one with the right context.
-- **Backup:** Claude Code deletes old sessions, after 30 days unless you change it. Goodu keeps a copy you can restore.
+- **Backup:** Claude Code deletes old sessions, after 30 days unless you change it. Goodu can keep a copy you can restore. It asks before making the first one, and you can set a time limit.
 - It also reads Codex sessions, and ChatGPT conversations you import.
 
 ![One session, with the list beside it](pictures/session.jpg)
