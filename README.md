@@ -6,7 +6,15 @@
 
 ![Goodu's Now page, showing sample data](pictures/now.jpg)
 
-## Try it
+## Get Goodu
+
+**Mac with an Apple chip (M1 or later), macOS 13.3 or later:** [download the Mac app](https://goodu.falconmastery.ai/test.html). It is signed and notarized by Apple. This is a test version, free until January 31, 2027, and goes on sale later. Its [privacy policy](https://goodu.falconmastery.ai/privacy.html) is separate.
+
+**Windows, Linux and other Macs:** use the browser version below. It still works but gets no new features. A Windows app comes later.
+
+The rest of this page is about the browser version.
+
+## Try the browser version
 
 You need [Node.js](https://nodejs.org) 22 or later, on a Mac, Windows or Linux.
 

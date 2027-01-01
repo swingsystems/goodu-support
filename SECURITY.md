@@ -1,5 +1,7 @@
 # Security and privacy in Goodu
 
+**This page covers the browser version only** (`npx goodu-cc`). For the Mac app, read its [privacy policy](https://goodu.falconmastery.ai/privacy.html).
+
 Goodu shows your Claude Code work in your own browser. To do that, it reads your sessions and can open a terminal on your computer. You should know exactly what it does before you run it.
 
 **Goodu is closed source.** It is free to use, but the code is not public, so you are trusting me the way you trust any app that isn't open source. This page tells you what you are trusting it with.
